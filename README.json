@@ -47,7 +47,7 @@
             "open_issues": 35,
             "owner": "flairNLP",
             "repo": "flair",
-            "stars": 14401,
+            "stars": 14400,
             "topics": [
               "machine-learning",
               "named-entity-recognition",
@@ -128,7 +128,7 @@
             "open_issues": 216,
             "owner": "apple",
             "repo": "tensorflow_macos",
-            "stars": 3640,
+            "stars": 3641,
             "topics": []
           },
           "first_seen": "2026-08-28T12:42:52.677Z"
@@ -181,11 +181,11 @@
             "id": 281528773,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T15:01:51Z",
+            "last_commit": "2026-11-30T02:22:57Z",
             "open_issues": 21,
             "owner": "intel",
             "repo": "neural-compressor",
-            "stars": 2736,
+            "stars": 2735,
             "topics": [
               "auto-tuning",
               "awq",
@@ -224,7 +224,7 @@
             "open_issues": 265,
             "owner": "plaidml",
             "repo": "plaidml",
-            "stars": 4560,
+            "stars": 4561,
             "topics": []
           },
           "first_seen": "2026-08-28T12:42:52.677Z"
@@ -270,7 +270,7 @@
             "open_issues": 699,
             "owner": "Theano",
             "repo": "Theano",
-            "stars": 10016,
+            "stars": 10017,
             "topics": []
           },
           "first_seen": "2026-08-28T12:42:52.677Z"
@@ -309,10 +309,10 @@
             "language": "Python",
             "license": "BSD-2-Clause",
             "last_commit": "2026-11-25T17:01:08Z",
-            "open_issues": 1851,
+            "open_issues": 1852,
             "owner": "numba",
             "repo": "numba",
-            "stars": 11228,
+            "stars": 11229,
             "topics": [
               "compiler",
               "cuda",
@@ -349,7 +349,7 @@
                 "open_issues": 216,
                 "owner": "apple",
                 "repo": "tensorflow_macos",
-                "stars": 3640,
+                "stars": 3641,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:42:52.677Z"
@@ -370,7 +370,7 @@
                 "open_issues": 265,
                 "owner": "plaidml",
                 "repo": "plaidml",
-                "stars": 4560,
+                "stars": 4561,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:42:52.677Z"
@@ -416,7 +416,7 @@
                 "open_issues": 699,
                 "owner": "Theano",
                 "repo": "Theano",
-                "stars": 10016,
+                "stars": 10017,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:42:52.677Z"
@@ -492,7 +492,7 @@
                 "open_issues": 521,
                 "owner": "yahoo",
                 "repo": "CMAK",
-                "stars": 11910,
+                "stars": 11909,
                 "topics": [
                   "big-data",
                   "cluster-management",
@@ -536,10 +536,10 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-25T17:01:08Z",
-                "open_issues": 1851,
+                "open_issues": 1852,
                 "owner": "numba",
                 "repo": "numba",
-                "stars": 11228,
+                "stars": 11229,
                 "topics": [
                   "compiler",
                   "cuda",
@@ -564,8 +564,8 @@
                 "id": 152616802,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T09:58:13Z",
-                "open_issues": 788,
+                "last_commit": "2026-11-30T09:37:23Z",
+                "open_issues": 787,
                 "owner": "NVIDIA",
                 "repo": "cuml",
                 "stars": 5330,
@@ -608,7 +608,7 @@
                 "open_issues": 0,
                 "owner": "NVIDIA",
                 "repo": "nvidia-docker",
-                "stars": 17639,
+                "stars": 17638,
                 "topics": [
                   "cuda",
                   "docker",
@@ -634,7 +634,7 @@
                 "open_issues": 833,
                 "owner": "NVIDIA",
                 "repo": "cutlass",
-                "stars": 10784,
+                "stars": 10788,
                 "topics": [
                   "cpp",
                   "cuda",
@@ -719,10 +719,10 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-25T17:01:08Z",
-                "open_issues": 1851,
+                "open_issues": 1852,
                 "owner": "numba",
                 "repo": "numba",
-                "stars": 11228,
+                "stars": 11229,
                 "topics": [
                   "compiler",
                   "cuda",
@@ -747,8 +747,8 @@
                 "id": 152616802,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T09:58:13Z",
-                "open_issues": 788,
+                "last_commit": "2026-11-30T09:37:23Z",
+                "open_issues": 787,
                 "owner": "NVIDIA",
                 "repo": "cuml",
                 "stars": 5330,
@@ -958,7 +958,7 @@
                 "open_issues": 250,
                 "owner": "isocpp",
                 "repo": "CppCoreGuidelines",
-                "stars": 45506,
+                "stars": 45507,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:42:52.677Z"
@@ -1036,8 +1036,8 @@
                 "id": 111860063,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T02:39:02Z",
-                "open_issues": 226,
+                "last_commit": "2026-11-30T07:09:03Z",
+                "open_issues": 230,
                 "owner": "googleapis",
                 "repo": "google-cloud-cpp",
                 "stars": 664,
@@ -1073,10 +1073,10 @@
                 "language": "CMake",
                 "license": "MIT",
                 "last_commit": "2026-11-27T23:47:11Z",
-                "open_issues": 1063,
+                "open_issues": 1076,
                 "owner": "microsoft",
                 "repo": "vcpkg",
-                "stars": 27655,
+                "stars": 27659,
                 "topics": [
                   "c",
                   "cmake",
@@ -1185,7 +1185,7 @@
                 "language": "Java",
                 "license": "NOASSERTION",
                 "last_commit": "2026-08-10T23:19:17Z",
-                "open_issues": 113,
+                "open_issues": 114,
                 "owner": "bytedeco",
                 "repo": "javacpp",
                 "stars": 4707,
@@ -1217,7 +1217,7 @@
                 "open_issues": 57,
                 "owner": "gabime",
                 "repo": "spdlog",
-                "stars": 29845,
+                "stars": 29858,
                 "topics": [
                   "cpp",
                   "cpp11",
@@ -1316,10 +1316,10 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2024-12-17T17:30:35Z",
-                "open_issues": 371,
+                "open_issues": 372,
                 "owner": "httpie",
                 "repo": "cli",
-                "stars": 38769,
+                "stars": 38774,
                 "topics": [
                   "api",
                   "api-client",
@@ -1357,11 +1357,11 @@
                 "id": 79510167,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-26T16:57:37Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-29T16:23:53Z",
+                "open_issues": 5,
                 "owner": "pypa",
                 "repo": "pipenv",
-                "stars": 25021,
+                "stars": 25018,
                 "topics": [
                   "packaging",
                   "pip",
@@ -1388,7 +1388,7 @@
                 "open_issues": 233,
                 "owner": "google",
                 "repo": "python-fire",
-                "stars": 28229,
+                "stars": 28231,
                 "topics": [
                   "cli",
                   "python"
@@ -1412,7 +1412,7 @@
                 "open_issues": 290,
                 "owner": "bottlepy",
                 "repo": "bottle",
-                "stars": 8803,
+                "stars": 8804,
                 "topics": [
                   "bottle",
                   "python",
@@ -1439,7 +1439,7 @@
                 "open_issues": 169,
                 "owner": "sanic-org",
                 "repo": "sanic",
-                "stars": 18637,
+                "stars": 18636,
                 "topics": [
                   "api-server",
                   "asgi",
@@ -1470,7 +1470,7 @@
                 "open_issues": 415,
                 "owner": "microsoft",
                 "repo": "nni",
-                "stars": 14369,
+                "stars": 14370,
                 "topics": [
                   "automated-machine-learning",
                   "automl",
@@ -1509,10 +1509,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-29T04:02:48Z",
-                "open_issues": 196,
+                "open_issues": 197,
                 "owner": "spotify",
                 "repo": "luigi",
-                "stars": 18797,
+                "stars": 18798,
                 "topics": [
                   "hadoop",
                   "luigi",
@@ -1536,10 +1536,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T22:17:19Z",
-                "open_issues": 17,
+                "open_issues": 20,
                 "owner": "locustio",
                 "repo": "locust",
-                "stars": 28314,
+                "stars": 28318,
                 "topics": [
                   "benchmarking",
                   "http",
@@ -1569,7 +1569,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-21T10:00:45Z",
-                "open_issues": 278,
+                "open_issues": 280,
                 "owner": "explosion",
                 "repo": "spaCy",
                 "stars": 34098,
@@ -1624,7 +1624,7 @@
                 "open_issues": 155,
                 "owner": "iluwatar",
                 "repo": "java-design-patterns",
-                "stars": 94915,
+                "stars": 94909,
                 "topics": [
                   "awesome-list",
                   "design-patterns",
@@ -1650,11 +1650,11 @@
                 "id": 7508411,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T21:05:06Z",
+                "last_commit": "2026-11-30T08:12:50Z",
                 "open_issues": 11,
                 "owner": "ReactiveX",
                 "repo": "RxJava",
-                "stars": 48146,
+                "stars": 48148,
                 "topics": [
                   "flow",
                   "java",
@@ -1704,7 +1704,7 @@
                 "open_issues": 2111,
                 "owner": "alibaba",
                 "repo": "fastjson",
-                "stars": 25547,
+                "stars": 25546,
                 "topics": [
                   "android",
                   "best-performance",
@@ -2121,8 +2121,8 @@
                 "id": 146080152,
                 "language": "Julia",
                 "license": "MIT",
-                "last_commit": "2026-11-12T06:11:25Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-30T09:39:46Z",
+                "open_issues": 2,
                 "owner": "FluxML",
                 "repo": "IRTools.jl",
                 "stars": 114,
@@ -2161,7 +2161,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T08:40:26.957Z",
+    "last_updated": "2026-11-30T09:47:33.633Z",
     "original_repository_info": {
       "archived": false,
       "description": "Natural Language Processing (NLP). Covering topics such as Tokenization, Part Of Speech tagging (POS), Machine translation, Named Entity Recognition (NER), Classification, and Sentiment analysis. ",
